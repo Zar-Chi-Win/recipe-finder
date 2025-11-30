@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xamaxis Recipe Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>👨‍🍳 Recipe Finder</h1>
+        
+        <div class="search-box">
+            <input type="text" id="ingredient-input" placeholder="Enter an ingredient (e.g., chicken, egg)">
+            <button id="search-btn">Find Recipes</button>
+        </div>
+
+        <div class="result-title" id="result-title"></div>
+        <div id="recipe-list" class="recipe-grid">
+            </div>
+    </div>
+
+    <div id="recipe-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div id="modal-body">
+                </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
